@@ -4,6 +4,8 @@ ASTRA AI is a mobile-first astrology platform with Firebase Authentication, priv
 
 ## Run locally
 
+Use Node.js 24.12 or newer for the Firebase Admin SDK runtime.
+
 1. Copy `.env.example` to `.env.local`.
 2. Set the Firebase web app and Admin SDK values, plus `GEMINI_API_KEY` and a currently supported `GEMINI_MODEL`.
 3. Install dependencies and start the app:
