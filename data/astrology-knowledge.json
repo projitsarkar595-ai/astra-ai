@@ -1,0 +1,123 @@
+[
+  {
+    "id": "zodiac-signs",
+    "category": "zodiac-signs",
+    "title": "Zodiac signs as symbolic archetypes",
+    "content": "Astrology traditions associate zodiac signs with recurring symbolic themes, elements, and qualities. The twelve-sign tropical zodiac and sidereal zodiacs use different reference frames, so sign labels can differ between systems. These descriptions are interpretive traditions, not scientifically established personality measures or reliable predictions.",
+    "keywords": ["zodiac", "sign", "sun sign", "moon sign", "rashi", "রাশি", "রাশিচক্র", "জ্যোতিষ", "राशि", "राशिचक्र", "ज्योतिष", "aries", "taurus", "gemini", "cancer", "leo", "virgo", "libra", "scorpio", "sagittarius", "capricorn", "aquarius", "pisces"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Sign meanings and zodiac systems vary; no personal placement is known without verified chart data.",
+    "published": true
+  },
+  {
+    "id": "astrology-houses",
+    "category": "astrology-houses",
+    "title": "Astrology houses",
+    "content": "In many natal astrology systems, houses are twelve symbolic divisions associated with areas of life. House meanings, house systems, and calculation methods differ. A chart's houses depend on accurate birth time and location and a calculation method; without a supplied calculated chart, no house placement should be asserted.",
+    "keywords": ["house", "houses", "ascendant", "lagna", "birth time", "birth location", "natal chart", "ভাব", "ঘর", "লগ্ন", "জন্মছক", "भाव", "घर", "लग्न", "कुंडली"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "educational-overview",
+    "uncertainty": "House systems vary, and a real chart calculation is required to identify personal house placements.",
+    "published": true
+  },
+  {
+    "id": "planetary-meanings",
+    "category": "planetary-meanings",
+    "title": "Traditional planetary symbolism",
+    "content": "Astrology traditions use planets and luminaries as symbols for themes such as communication, responsibility, emotion, or growth. Meanings vary across traditions and chart methods. Symbolic associations are not evidence that a planet causes a personal event, and no placement can be inferred without a calculated chart.",
+    "keywords": ["planet", "planets", "sun", "moon", "mercury", "venus", "mars", "jupiter", "saturn", "rahu", "ketu", "graha", "গ্রহ", "গ্রহগুলো", "ग्रह", "ग्रहों"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Interpretations are symbolic and tradition-dependent; planetary positions require calculation.",
+    "published": true
+  },
+  {
+    "id": "nakshatras",
+    "category": "nakshatras",
+    "title": "Nakshatras in Jyotish",
+    "content": "Many Jyotish traditions divide the ecliptic into 27 lunar mansions called nakshatras; some traditions also discuss a 28th. Each is associated with symbolic qualities and interpretive frameworks. A person's Moon nakshatra requires an accurate birth chart calculation and must not be guessed from a name or general description.",
+    "keywords": ["nakshatra", "nakshatras", "lunar mansion", "jyotish", "moon nakshatra", "birth chart", "নক্ষত্র", "নক্ষত্রগুলো", "नक्षत्र", "नक्षत्रों"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Nakshatra usage and interpretation vary; personal placements require a verified calculation.",
+    "published": true
+  },
+  {
+    "id": "vedic-astrology",
+    "category": "vedic-astrology",
+    "title": "Vedic astrology overview",
+    "content": "Jyotish, often called Vedic astrology, includes diverse Indian astrological traditions and methods. Practitioners may use sidereal zodiac frameworks, houses, nakshatras, and timing systems, with differences in calculation and interpretation. These traditions offer cultural and symbolic perspectives, not certainty about future events.",
+    "keywords": ["vedic astrology", "jyotish", "sidereal", "rashi", "dasha", "graha", "nakshatra", "वैदिक ज्योतिष", "वैदिक", "জ্যোতিষ", "বৈদিক"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "educational-overview",
+    "uncertainty": "Schools and methods differ; an AI explanation is not a substitute for a verified chart or a human cultural expert.",
+    "published": true
+  },
+  {
+    "id": "birth-chart-interpretation",
+    "category": "birth-chart-interpretation",
+    "title": "Birth chart interpretation limits",
+    "content": "A natal chart is a map calculated from date, time, place, and a specified astronomical and astrological method. Small time differences can affect some placements. This application does not include a chart calculation engine, so it cannot truthfully claim a rising sign, planetary position, house, or personalized chart reading. It can explain chart concepts generally.",
+    "keywords": ["birth chart", "natal chart", "calculate", "calculation", "ascendant", "rising sign", "birth details", "birth time", "birth location", "कुंडली", "जन्म कुंडली", "गणना", "জন্মছক", "জন্মকুণ্ডলী", "হিসাব", "গণনা"],
+    "source": "ASTRA AI product capability note",
+    "sourceType": "educational-overview",
+    "uncertainty": "No chart data is available unless a trusted calculation engine supplies it; user-provided birth details alone are not a calculated chart.",
+    "published": true
+  },
+  {
+    "id": "marriage-compatibility",
+    "category": "marriage-compatibility",
+    "title": "Marriage compatibility traditions",
+    "content": "Some astrology traditions compare charts or symbolic factors when discussing partnership and marriage. Methods, criteria, and cultural meaning vary. Such comparisons cannot determine whether a relationship will succeed, replace consent and communication, or justify pressuring someone to marry or separate.",
+    "keywords": ["marriage", "compatibility", "matching", "guna milan", "relationship", "partner", "विवाह", "मिलान", "বিয়ে", "সম্পর্ক"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Compatibility practices vary and are not reliable evidence about relationship outcomes.",
+    "published": true
+  },
+  {
+    "id": "career-astrology",
+    "category": "career-astrology",
+    "title": "Career astrology as reflection",
+    "content": "Astrological traditions sometimes interpret chart symbols in relation to vocation, work preferences, or life direction. These are reflective frameworks, not validated career assessments or financial advice. Career and money decisions should use the person's goals, circumstances, reliable information, and qualified professional guidance where appropriate.",
+    "keywords": ["career", "finance", "money", "job", "work", "profession", "education", "study", "business", "करियर", "नौकरी", "वित्त", "পেশা", "চাকরি", "অর্থ"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "No chart calculation is available here, and astrology cannot guarantee career or financial outcomes.",
+    "published": true
+  },
+  {
+    "id": "relationship-astrology",
+    "category": "relationship-astrology",
+    "title": "Relationship astrology",
+    "content": "Relationship astrology uses symbolic chart themes to prompt reflection about connection and communication. Interpretations differ and cannot reveal another person's private thoughts, consent, or future actions. Respect, safety, and direct communication matter more than a symbolic reading.",
+    "keywords": ["relationship", "love", "partner", "communication", "compatibility", "marriage", "feelings", "रिश्ता", "प्रेम", "संबंध", "সম্পর্ক", "ভালোবাসা", "প্রেম"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Astrology cannot establish another person's feelings or predict relationship outcomes.",
+    "published": true
+  },
+  {
+    "id": "numerology",
+    "category": "numerology",
+    "title": "Numerology overview",
+    "content": "Numerology assigns symbolic meanings to numbers, dates, or letters in several different systems. Calculation conventions and interpretations vary. Numerology is not a scientifically validated way to establish personality or predict events; any personal calculation should state the method and inputs used.",
+    "keywords": ["numerology", "number", "life path", "personal year", "name number", "calculation", "अंक ज्योतिष", "अंक", "संख्या", "সংখ্যাতত্ত্ব", "সংখ্যা"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Systems vary and are symbolic; no number should be presented as a factual diagnosis or guaranteed forecast.",
+    "published": true
+  },
+  {
+    "id": "tarot-meanings",
+    "category": "tarot-meanings",
+    "title": "Tarot symbolism",
+    "content": "Tarot decks contain illustrated cards interpreted through different traditions. Readers may use card meanings as prompts for reflection, storytelling, or discussion. This application does not draw physical cards, access hidden facts, contact spirits, or predict certain outcomes.",
+    "keywords": ["tarot", "card", "cards", "major arcana", "minor arcana", "symbol", "reading", "टैरो", "कार्ड", "ট্যারো", "তাস", "কার্ড"],
+    "source": "ASTRA AI educational note",
+    "sourceType": "traditional-interpretation",
+    "uncertainty": "Card meanings vary by deck and reader; tarot is not a method for verifying facts or guaranteeing outcomes.",
+    "published": true
+  }
+]

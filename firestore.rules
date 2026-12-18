@@ -1,0 +1,89 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    function validDisplayName(value) {
+      return value is string && value.size() > 0 && value.size() <= 80;
+    }
+
+    function validPhotoURL(value) {
+      return value == null
+        || (value is string
+          && value.size() <= 2048
+          && value.matches('https://.*'));
+    }
+
+    match /users/{uid} {
+      allow get: if isOwner(uid);
+      allow list: if false;
+      allow create, delete: if false;
+      allow update: if isOwner(uid)
+        && request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['displayName', 'photoURL'])
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.email == resource.data.email
+        && request.resource.data.phoneNumber == resource.data.phoneNumber
+        && request.resource.data.accountType == resource.data.accountType
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.updatedAt == resource.data.updatedAt
+        && validDisplayName(request.resource.data.displayName)
+        && validPhotoURL(request.resource.data.photoURL);
+
+      match /chats/{chatId} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /conversations/{conversationId} {
+        allow read, write: if false;
+
+        match /messages/{messageId} {
+          allow read, write: if false;
+        }
+      }
+
+      match /birthInformation/{informationId} {
+        allow read, write: if false;
+      }
+
+      match /transactions/{transactionId} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+
+      match /trial/{trialId} {
+        allow read: if isOwner(uid);
+        allow write: if false;
+      }
+    }
+
+    match /trialClaims/{claimId} {
+      allow read, write: if false;
+    }
+
+    match /aiConfiguration/{document=**} {
+      allow read, write: if false;
+    }
+
+    match /astrologyKnowledge/{articleId} {
+      allow read, write: if false;
+    }
+
+    match /serverRateLimits/{limitId} {
+      allow read, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
