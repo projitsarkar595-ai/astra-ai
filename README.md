@@ -4,7 +4,8 @@ ASTRA AI is a mobile-first astrology platform with Firebase Authentication, priv
 
 ## Run locally
 
-Use Node.js 24.x for the Firebase Admin runtime used by this deployment.
+Use Node.js 24.x for the Firebase Admin runtime used by this deployment. Firebase Admin's
+`jwks-rsa` dependency is pinned to 3.2.2 to avoid an ESM-only dependency in server functions.
 
 1. Copy `.env.example` to `.env.local`.
 2. Set the Firebase web app and Admin SDK values, plus `GEMINI_API_KEY` and a currently supported `GEMINI_MODEL`.

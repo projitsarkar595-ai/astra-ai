@@ -33,6 +33,9 @@
     "typescript": "^5.7.2"
   },
   "overrides": {
+    "firebase-admin": {
+      "jwks-rsa": "3.2.2"
+    },
     "postcss": "^8.5.35"
   }
 }
